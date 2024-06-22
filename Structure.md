@@ -25,12 +25,12 @@
 |    |   |—- lobby.dart
 |    |
 |    /—- intro_screen.dart
-|    /—- 
+|    /—- main_page.dart
 |
 |-- /authentication
 |    |-- login_page.dart
 |    |-- splashscreen.dart
-|    |-- mian_page.dart
+|    |-- 
 |
 |-- /utils
 |    |-- no_animation_between_pages.dart
