@@ -1,5 +1,6 @@
 **Structure of the flutter application: ** <br>
 
+````````
 /lib
 |-- main.dart
 |
@@ -11,7 +12,7 @@
 |    |-- user_location.dart
 |
 |-- /screens
-|    |-- start.dart //muss noch created werden
+|    |-- start.dart 
 |    |-- lobby.dart
 |    |-- setup.dart
 |    |-- bottom_navigation.dart
@@ -29,7 +30,7 @@
 |    |-- no_animation_between_pages.dart
 |
 |-- /compass
-|    |-- [LICENSE.md](http://license.md/)
+|    |-- LICENSE.md
 |    |-- compass.dart
 |    |-- utils.dart
 |
@@ -37,3 +38,4 @@
 |-- apple_logo.png
 |-- google_logo.png
 
+````````
