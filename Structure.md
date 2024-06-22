@@ -21,11 +21,16 @@
 |    |   |—- settings_page.dart
 |    |
 |    |—- /game_preparation
+|    |   |—- setup.dart
+|    |   |—- lobby.dart
+|    |
+|    /—- intro_screen.dart
+|    /—- 
 |
 |-- /authentication
 |    |-- login_page.dart
 |    |-- splashscreen.dart
-|    |--
+|    |-- mian_page.dart
 |
 |-- /utils
 |    |-- no_animation_between_pages.dart
