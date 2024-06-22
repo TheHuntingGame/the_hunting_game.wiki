@@ -2,11 +2,11 @@
 Flutter 3.22.2 • channel stable <br>
 Dart 3.4.3 <br>
 
- qr_flutter: 4.1.0 <br>
- geolocator: 12.0.0 <br>
- permission_handler: 11.3.1 <br>
- flutter_map: 7.0.1 <br>
- latlong2: 0.9.1 <br>
+ qr_flutter: 4.1.0, for displaying QR-Codes<br>
+ geolocator: 12.0.0, getting location from user<br>
+ permission_handler: 11.3.1, requests and handels permissions<br>
+ flutter_map: 7.0.1, displaying map<br>
+ latlong2: 0.9.1, convert position into latitude and longitude coordiants<br>
  meta: ^1.12.0 <br>
  shared_preferences: 2.2.3 <br>
  flutter_dotenv: ^5.1.0 <br>
