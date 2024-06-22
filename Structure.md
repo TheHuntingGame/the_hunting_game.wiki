@@ -10,6 +10,7 @@
 |    |-- textfield.dart
 |    |-- square_tile.dart
 |    |-- user_location.dart
+|    |—- transport_option.dart
 |
 |-- /screens
 |    |-- start.dart 
@@ -21,9 +22,9 @@
 |    |-- settings_page.dart
 |    |-- chat_page.dart
 |
-|-- /auth
+|-- /authentication
 |    |-- login_page.dart
-|    |-- register_page.dart
+|    |-- splashscreen.dart
 |    |--
 |
 |-- /utils
