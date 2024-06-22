@@ -1,4 +1,4 @@
-**Structure of the flutter application: ** <br>
+**Structure of the flutter application:** <br>
 
 ````````
 /lib
@@ -13,14 +13,14 @@
 |    |—- transport_option.dart
 |
 |-- /screens
-|    |-- start.dart 
-|    |-- lobby.dart
-|    |-- setup.dart
-|    |-- bottom_navigation.dart
-|    |-- main_page.dart
-|    |-- shop_page.dart
-|    |-- settings_page.dart
-|    |-- chat_page.dart
+|    |-- /in_game
+|    |   |—- chat_page.dart
+|    |   |—- bottom_navigation.dart
+|    |   |—- map_page.dart
+|    |   |—- shop_page.dart
+|    |   |—- settings_page.dart
+|    |
+|    |—- /game_preparation
 |
 |-- /authentication
 |    |-- login_page.dart
